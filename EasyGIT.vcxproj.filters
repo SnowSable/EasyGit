@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source"><UniqueIdentifier>{E4A19F30-5AC9-4728-B07D-683268975B40}</UniqueIdentifier></Filter>
+    <Filter Include="Assets"><UniqueIdentifier>{87738A68-D786-484E-B444-BCA31656EE95}</UniqueIdentifier></Filter>
+    <Filter Include="Tests"><UniqueIdentifier>{9FC27792-D68F-48BA-836F-B77E4183AA9A}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Main.cpp"><Filter>Source</Filter></ClCompile>
+    <ClCompile Include="src\Publish.cpp"><Filter>Source</Filter></ClCompile>
+    <ClCompile Include="src\Credentials.cpp"><Filter>Source</Filter></ClCompile>
+    <ClInclude Include="src\EasyGit.h"><Filter>Source</Filter></ClInclude>
+    <ResourceCompile Include="assets\EasyGIT.rc"><Filter>Assets</Filter></ResourceCompile>
+    <Image Include="assets\EasyGIT.ico"><Filter>Assets</Filter></Image>
+    <None Include="assets\EasyGIT.manifest"><Filter>Assets</Filter></None>
+    <None Include="tests\Integration.ps1"><Filter>Tests</Filter></None>
+    <None Include="tests\CheckIcon.ps1"><Filter>Tests</Filter></None>
+    <None Include="assets\MakeIcon.ps1"><Filter>Assets</Filter></None>
+    <None Include="README.md" />
+  </ItemGroup>
+</Project>
